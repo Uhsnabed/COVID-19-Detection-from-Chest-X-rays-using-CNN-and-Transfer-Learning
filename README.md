@@ -80,3 +80,5 @@ The dataset is not included in this repository. Please arrange the dataset accor
 ## Disclaimer
 
 This project is developed for educational and experimental purposes. It is not intended for clinical diagnosis or medical decision-making.
+<img width="1144" height="193" alt="output" src="https://github.com/user-attachments/assets/539becf0-08dd-44b9-8983-ae47a76f7519" />
+
