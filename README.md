@@ -1,0 +1,2 @@
+# COVID-19-Detection-from-Chest-X-rays-using-CNN-and-Transfer-Learning
+Developed a three-class chest X-ray classification model using PyTorch and transfer learning with a pretrained ResNet18 architecture to identify COVID-19, viral pneumonia, and normal cases.    Implemented image preprocessing, normalization, data augmentation, and a customized classification head for multi-class medical image classification.
